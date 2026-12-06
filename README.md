@@ -40,6 +40,6 @@ Evaluated on the validation split (121 images, 123 tumor instances).
 
 ## Figures
 
-![Training curves](training_curves.png)
+![Training curves](training_curves(1).png)
 ![Normalized confusion matrix](confusion_matrix.png)
 ![Failure cases (green = ground truth, red = prediction)](failure_cases.png)
