@@ -38,3 +38,8 @@ Evaluated on the validation split (121 images, 123 tumor instances).
 | PyTorch CPU | 131.7 |
 | ONNX CPU | 103.3 |
 
+## Figures
+
+![Training curves](training_curves.png)
+![Normalized confusion matrix](confusion_matrix.png)
+![Failure cases (green = ground truth, red = prediction)](failure_cases.png)
